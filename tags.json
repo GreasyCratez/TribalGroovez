@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "tribal-groovez",
+  "kind": "instrument",
+  "style": "drum-machine",
+  "family": "Synth",
+  "tags": ["drums", "step-sequencer", "groovebox", "p-locks"],
+  "clap": ["instrument", "drum-machine", "synthesizer", "stereo"],
+  "vst3": "Instrument|Drum|Synth"
+}

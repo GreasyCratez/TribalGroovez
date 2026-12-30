@@ -1,0 +1,18 @@
+{
+  "name": "Tribal Groovez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "TrGv",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Drum",
+  "file32": "VST/tribal-groovez-arm32.so",
+  "file64": "VST/tribal-groovez-arm64.so",
+  "description": "Groove box with eight drum parts and two mono synth parts in one 64-step pattern: 121 calculated drum waves, 50 synth waves, a resonant filter with drive and glide on each synth, two accent tracks, eleven insert effects, a cross-fed delay, motion sequences, 64 patterns and a song.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
